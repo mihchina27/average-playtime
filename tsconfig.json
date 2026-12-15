@@ -1,0 +1,26 @@
+{
+  "include": [
+    "frontend",
+    ".millennium/types"
+  ],
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noImplicitReturns": false,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "paths": {
+      "millennium": [
+        "./.millennium/lsp/ts"
+      ]
+    },
+    "typeRoots": [
+      "./.millennium/types",
+      "./node_modules/@types"
+    ]
+  }
+}

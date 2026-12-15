@@ -1,0 +1,16 @@
+[plugin]
+id = "average-playtime"
+name = "Average Playtime"
+version = "1.0.0"
+author = "mihchina27"
+description = "Shows how long other players have played each game, next to your own playtime."
+
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "average-playtime.star"
